@@ -1,0 +1,5 @@
+{
+  "name": "claude-prompt-master",
+  "owner": { "name": "b2vp545yzt-ops" },
+  "plugins": [{ "name": "prompt-master", "source": "./" }]
+}
